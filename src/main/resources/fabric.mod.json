@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "netheritecounter",
+  "version": "${version}",
+  "name": "Ancient Debris Counter",
+  "environment": "client",
+  "entrypoints": { "client": ["com.netheritecounter.NetheriteCounter"] },
+  "depends": { "fabricloader": ">=0.18", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
